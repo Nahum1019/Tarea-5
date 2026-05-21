@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #0a0a0a;
+    color: #e8e2d9;
+    line-height: 1.6;
+}
+ 
+header {
+    background: linear-gradient(135deg, #4702e7, #09cece);
+    color: #000000;
+    padding: 20px 40px;
+    margin: 18px auto;
+    max-width: 1100px;
+    border-radius: 40px;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+ 
+header h1 {
+    margin: 0;
+    font-size: 2.8rem;
+    font-weight: bold;
+}
+ 
+.header-logo {
+    width: 300px;
+    height: 300px;
+    min-width: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid rgba(255,255,255,0.4);
+    display: block;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+}
+ 
+.header-logo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+ 
+nav {
+    background: linear-gradient(135deg, #4702e7, #09cece);
+    padding: 0;
+    margin: 18px auto;
+    max-width: 1100px;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 120, 0, 0.25);
+}
+ 
+nav ul { 
+    list-style: none; 
+    display: flex; 
+    justify-content: center; 
+    flex-wrap: wrap;
+}
+ 
+nav ul li { 
+    margin: 0; 
+}
+ 
+nav ul li a {
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 16px 28px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.25s ease;
+    border-bottom: 3px solid transparent;
+}
+ 
+nav ul li a:hover { 
+    background-color: rgba(255, 255, 255, 0.25);
+    border-bottom-color: rgba(255, 255, 255, 0.5);
+}
+ 
+nav ul li a.activo {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-bottom-color: rgba(255, 255, 255, 0.8);
+}
+
+section {
+  background: linear-gradient(135deg, #4702e7, #09cece);
+  color: #000000;
+  text-align: justify ;
+  justify-content: center;
+  padding: 28px 40px;
+  margin: 18px auto;
+  max-width: 1500px;
+  border-radius: 40px;
+  box-shadow: 0 0 22px rgba(26, 1, 243, 0.5);
+}
+
+.Seccion-DGBZ {
+    display: flex;
+    width: 130%;
+    height: 550px;
+    max-width: 1450px;
+    gap: 15px;
+    z-index: 1;
+}
+
+.Seccion-FUNKO-POP {
+    display: flex;
+    width: 130%;
+    height: 550px;
+    max-width: 1450px;
+    gap: 15px;
+    z-index: 1;
+}
+
+.Seccion-JRC {
+    display: flex;
+    width: 130%;
+    height: 550px;
+    max-width: 1450px;
+    gap: 15px;
+    z-index: 1;
+}
+
+.Seccion-EXTRAS {
+    display: flex;
+    width: 130%;
+    height: 550px;
+    max-width: 1450px;
+    gap: 15px;
+    z-index: 1;
+}
+
+.tarjeta{
+    position: relative;
+    flex: 0.7;
+    border-radius: 25px;
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: flex-end;
+}
+
+.tarjeta1{
+    position: relative;
+    flex: 0.7;
+    border-radius: 25px;
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: flex-end;
+}
+
+.tarjeta1:hover{
+    flex: 5;
+    border: 1px solid rgba(255, 255, 255, 0.3)  ;
+}
+
+.tarjeta:hover{
+    flex: 0.9;
+    border: 1px solid rgba(255, 255, 255, 0.3)  ;
+}
+
+.tarjeta .tarjeta1 .contenido{
+    padding: 35px;
+    width: 150%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, transparent 100%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    transform: translateY(100%);
+    transition: all 0.5s ease;
+}
+
+.contenido h2{
+    color: black;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.contenido a{
+    color: turquoise;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.arrow{
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}   
+.tarjeta:hover .arrow{
+    transform: translateX(5px);
+}
+
+footer {
+  background: linear-gradient(135deg, #4702e7, #09cece);
+  color: black;
+  text-align: center;
+  padding: 18px 40px;
+  margin: 18px auto;
+  max-width: 1100px;
+  border-radius: 40px;
+  box-shadow: 0 0 22px rgba(216, 120, 245, 0.5);
+}
